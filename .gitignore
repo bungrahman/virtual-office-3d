@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-cvm/
+.harness/
+.bun-cache/
+audits/
+app.db
+app.db-shm
+app.db-wal
+blobs/
+*.tsbuildinfo*
+.env
+.env.*

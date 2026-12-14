@@ -1,0 +1,9 @@
+{
+  "description": "A 3D virtual office on one island for a content creator team, with AI employees, content production workflow, and an approval chain before posting.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "Virtual Office 3D",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "virtual-office-3d"
+}
